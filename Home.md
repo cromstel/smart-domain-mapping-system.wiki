@@ -77,7 +77,7 @@ flowchart TB
 ## 3. Project Structure
 
 ```
-C:\projects\Domain Mapping System\
+\Domain Mapping System\
 ├── .github/                 # CI (ci.yml, codeql.yml, release.yml), dependabot.yml
 ├── admin/
 │   ├── css/admin.css
